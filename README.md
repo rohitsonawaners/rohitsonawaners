@@ -21,8 +21,8 @@ I enjoy building modern, responsive and user-friendly web applications.
 
 ### 🌐 Connect with me
 
-- LinkedIn: [Add your LinkedIn URL]
-- Portfolio: [Add your Portfolio URL]
+- LinkedIn: https://www.linkedin.com/in/rohitsonawane-dev/
+- Portfolio: 
 
 ---
 
