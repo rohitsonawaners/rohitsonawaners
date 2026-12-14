@@ -1,115 +1,115 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · rohitsonawaners</sub></p>
-<h1>Rohit Sonawane</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Web Developer | MCA Student | React.js &amp; JavaScript | Building modern, responsive web experiences</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Surat</sub></p>
-<p><a href="https://github.com/rohitsonawaners">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/175189801?u=5a306ee8eacd437ff2a975e8677191f4d68506be&amp;v=4" width="180" alt="Rohit Sonawane GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rohit%20Sonawane&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Developer&descSize=20&descAlignY=60" width="100%" alt="Rohit Sonawane banner" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=React.js+%26+JavaScript+Developer;MCA+Student+%7C+Based+in+Surat%2C+India;Building+modern%2C+responsive+web+experiences;Exploring+AI+%2B+Web+with+Python+%26+Groq" alt="Typing animation" />
+</a>
+
+<br/>
+
+![Location](https://img.shields.io/badge/Surat%2C_India-0f2027?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Role](https://img.shields.io/badge/Frontend_%7C_Full--Stack-2c5364?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Status](https://img.shields.io/badge/Open_to_Opportunities-22c55e?style=for-the-badge&logo=checkmarx&logoColor=white)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · CSS · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 2 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>16 contributions · 6 active days</p></td>
-</tr>
+## 👋 About Me
+
+I'm a **web developer and MCA student** who enjoys turning ideas into fast, clean, and responsive interfaces. I work mainly with **React.js and JavaScript**, and I'm growing into full-stack and AI-powered applications using **Python** and modern APIs.
+
+- 🔭 Currently building: AI-powered web apps and React projects
+- 🌱 Currently learning: full-stack architecture, API design, and advanced React patterns
+- 🎯 Looking for: **internship / junior frontend or full-stack roles**
+- 💬 Ask me about: React, JavaScript, CSS, and building with the Groq API
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,react,html,css,python,git,github,vscode&perline=8" alt="Tech stack icons" />
+
+</div>
+
+| Area | Technologies |
+|:--|:--|
+| **Frontend** | React.js, JavaScript (ES6+), HTML5, CSS3 |
+| **Backend / AI** | Python, Groq API |
+| **Tools** | Git, GitHub, VS Code |
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/rohitsonawaners/dhwani-ai">Dhwani AI</a></h3>
+      <p>An AI-powered virtual friend that holds natural conversations, built with JavaScript, Python and the Groq API.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 <a href="https://github.com/rohitsonawaners/WorkSphere-AI">WorkSphere AI</a></h3>
+      <p>A JavaScript project focused on productivity and workflow. <!-- TODO: replace with a one-line description of what it does --></p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎴 <a href="https://github.com/rohitsonawaners/indian-celebrity-cards">Indian Celebrity Cards</a></h3>
+      <p>A responsive card-based UI built with React.js to practice components, props and styling.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📌 More on my profile</h3>
+      <p>Browse all repositories to see what I'm building and learning in public.</p>
+      <p><a href="https://github.com/rohitsonawaners?tab=repositories">View all repositories →</a></p>
+    </td>
+  </tr>
 </table>
 
-<p><sub>Web Developer | MCA Student | React.js &amp; JavaScript | Building modern, responsive web experiences</sub></p>
+---
 
-<h2>Proof at a glance</h2>
+## 📊 GitHub Stats
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>16</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<div align="center">
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rohitsonawaners"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Rohit Sonawane GitHub proof metrics" />
-</picture></a>
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rohitsonawaners&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitsonawaners&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
-<h2>Selected work</h2>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitsonawaners&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%" alt="Contribution graph" />
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&repos=rohitsonawaners%2Fdhwani-ai%2Crohitsonawaners%2Frohitsonawaners%2Crohitsonawaners%2FWorkSphere-AI%2Crohitsonawaners%2Findian-celebrity-cards&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&repos=rohitsonawaners%2Fdhwani-ai%2Crohitsonawaners%2Frohitsonawaners%2Crohitsonawaners%2FWorkSphere-AI%2Crohitsonawaners%2Findian-celebrity-cards&v=recruiter-projects-1&mode=dark" width="100%" alt="Rohit Sonawane selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/rohitsonawaners/dhwani-ai">dhwani-ai</a></h3>
-<p>AI-powered virtual friend built with JavaScript, Python and the Groq API.</p>
-<p><sub>JavaScript · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/rohitsonawaners/dhwani-ai">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+</div>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/rohitsonawaners/rohitsonawaners">rohitsonawaners</a></h3><p>Personal GitHub profile and portfolio</p><p><sub>Open source · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/rohitsonawaners/WorkSphere-AI">WorkSphere-AI</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/rohitsonawaners/indian-celebrity-cards">indian-celebrity-cards</a></h3><p>Indian celebrity cards built using React.js for practice.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+---
 
-<h2>Technical toolkit</h2>
+## 🤝 Let's Connect
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Rohit Sonawane technology stack" />
-</picture>
-</p>
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>68% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>18% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>10% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>4% of public code</sub></td>
-<td width="20%" align="center"><strong>Batchfile</strong><br /><sub>0% of public code</sub></td>
-</tr>
-</table>
+I'm open to internships, junior roles, and collaborations on useful, well-built products.
 
-<h2>Consistency signal</h2>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohitsonawaners)
+<!-- Add these when ready:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+-->
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=rohitsonawaners&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175189801%3Fu%3D5a306ee8eacd437ff2a975e8677191f4d68506be%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Rohit Sonawane contribution activity" />
-</picture>
-</p>
+<br/>
 
-<hr />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="Footer" />
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/rohitsonawaners">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Rohit Sonawane · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rohitsonawaners">GitSkins</a></sub></p>
+</div>
