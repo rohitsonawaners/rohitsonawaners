@@ -1,23 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0e7490&height=190&section=header&text=Rohit%20Sonawane&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20MERN%20%26%20Frontend%20Developer%20%7C%20MCA%20Student%20%7C%20Surat&descAlignY=60&descSize=16&descColor=cbd5e1&animation=fadeIn" width="100%" alt="Rohit Sonawane" />
+<p><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0e7490&height=190&section=header&text=Rohit%20Sonawane&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20MERN%20%E2%80%A2%20Frontend%20Developer%20%7C%20MCA%20Student%20%7C%20Surat&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Rohit Sonawane" /></p>
 
-<a href="https://github.com/rohitsonawaners">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Building+modern%2C+responsive+web+experiences;MERN+Stack+%7C+React.js+%7C+Node.js+%7C+Express;Shipping+AI-powered+apps+with+Groq+API;Open+to+internships+%26+engineering+roles" alt="Typing subtitle" />
-</a>
-
-<br /><br />
+<p><a href="https://github.com/rohitsonawaners"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Building+modern%2C+responsive+web+experiences;MERN+Stack+%7C+React.js+%7C+Node.js+%7C+Express;Shipping+AI-powered+apps+with+Groq+API;Open+to+internships+%26+engineering+roles" alt="Typing subtitle" /></a></p>
 
 <p>
-  <a href="mailto:sonawaner035@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sonawaner035%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/rohitsonawane-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-rohitsonawane--dev-0f172a?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/rohitsonawaners">
-    <img src="https://img.shields.io/badge/GitHub-rohitsonawaners-0f172a?style=for-the-badge&logo=github&logoColor=f8fafc" alt="GitHub" />
-  </a>
+  <a href="mailto:sonawaner035@gmail.com"><img src="https://img.shields.io/badge/Email-sonawaner035%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rohitsonawane-dev"><img src="https://img.shields.io/badge/LinkedIn-rohitsonawane--dev-0f172a?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://github.com/rohitsonawaners"><img src="https://img.shields.io/badge/GitHub-rohitsonawaners-0f172a?style=for-the-badge&logo=github&logoColor=f8fafc" alt="GitHub" /></a>
 </p>
 
 </div>
@@ -37,7 +27,7 @@
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Total Stars</sub></td>
+<td width="25%" align="center"><strong>10</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>25</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>1</strong><br /><sub>Follower</sub></td>
 </tr>
@@ -81,9 +71,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,js,nodejs,express,mongodb,tailwind,vite,html,css,git,github&theme=dark" alt="Tech Stack Icons" />
-
-<br /><br />
+<p><img src="https://skillicons.dev/icons?i=react,js,nodejs,express,mongodb,tailwind,vite,html,css,git,github&theme=dark" alt="Tech Stack Icons" /></p>
 
 <p><sub>Also working with <strong>Groq API</strong> · <strong>REST APIs</strong> · <strong>SSE Streaming</strong> · <strong>JWT &amp; RBAC</strong> · <strong>Vitest &amp; Playwright</strong></sub></p>
 
@@ -113,12 +101,8 @@
 <table width="100%">
 <tr>
 <td width="60%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to internships, thoughtful teams, ambitious products, and full-stack / frontend engineering work.</p></td>
-<td width="40%" valign="middle" align="right">
-  <a href="mailto:sonawaner035@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/rohitsonawane-dev"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/rohitsonawaners"><strong>GitHub</strong></a>
-</td>
+<td width="40%" valign="middle" align="right"><a href="mailto:sonawaner035@gmail.com"><strong>Email</strong></a>&nbsp;·&nbsp;<a href="https://www.linkedin.com/in/rohitsonawane-dev"><strong>LinkedIn</strong></a>&nbsp;·&nbsp;<a href="https://github.com/rohitsonawaners"><strong>GitHub</strong></a></td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:1e1b4b,100:0f172a&height=90&section=footer" width="100%" alt="Footer Wave" />
+<p><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:1e1b4b,100:0f172a&height=90&section=footer" width="100%" alt="Footer Wave" /></p>
